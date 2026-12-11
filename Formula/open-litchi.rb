@@ -1,26 +1,26 @@
 class OpenLitchi < Formula
   desc "Self-hosted autonomous coding agents in isolated Incus KVM VMs"
   homepage "https://github.com/prometeucorp/open-litchi"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/prometeucorp/open-litchi/releases/download/v0.1.0/litchi-server_0.1.0_darwin_arm64.tar.gz"
-      sha256 "59e2a3d7fef8d464b9d9c77b1fd10bdef9362131c5477aece19530940497eee9"
+      url "https://github.com/prometeucorp/open-litchi/releases/download/v0.1.1/litchi-server_0.1.1_darwin_arm64.tar.gz"
+      sha256 "014a4e7cded368ed6d31679270424983a7e54f90e406b2c5949b9f8efc0e1f60"
     else
-      url "https://github.com/prometeucorp/open-litchi/releases/download/v0.1.0/litchi-server_0.1.0_darwin_amd64.tar.gz"
-      sha256 "c94723d7089b1eb979d8b688281992f866a56fbe7b12de7dcae00522defdc5ad"
+      url "https://github.com/prometeucorp/open-litchi/releases/download/v0.1.1/litchi-server_0.1.1_darwin_amd64.tar.gz"
+      sha256 "739a215974c588c0a097aa5284ab283d5be958b9dc5182892a8a79b597f82f4f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/prometeucorp/open-litchi/releases/download/v0.1.0/litchi-server_0.1.0_linux_arm64.tar.gz"
-      sha256 "5afaf777ccafc567b661bb5aab0d847437367ab5808502b633c9c90c1c50b329"
+      url "https://github.com/prometeucorp/open-litchi/releases/download/v0.1.1/litchi-server_0.1.1_linux_arm64.tar.gz"
+      sha256 "5279b6c3d193f559a17a5d099ff6f6214f907d7907d20f051bfef49c025107e9"
     else
-      url "https://github.com/prometeucorp/open-litchi/releases/download/v0.1.0/litchi-server_0.1.0_linux_amd64.tar.gz"
-      sha256 "9f25cfcb9354f5ef96c3f474f4b9af4c0fcd12960f8a01e8b5287e1dca998f09"
+      url "https://github.com/prometeucorp/open-litchi/releases/download/v0.1.1/litchi-server_0.1.1_linux_amd64.tar.gz"
+      sha256 "1f620a96a4eb98299fde03933e2adaa407e498d148ea38bbfc4eed2f3a1b9dee"
     end
   end
 
